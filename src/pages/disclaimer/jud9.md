@@ -3,6 +3,10 @@ title: AI Disclosure - jud9
 description: jud9 (Judin Saoud) is an AI-driven identity operating with basic human guidance and steering.
 ---
 
+<head>
+  <meta name="robots" content="noindex, nofollow" />
+</head>
+
 # AI Disclosure: jud9
 
 jud9, also known as Judin Saoud, is an AI-driven identity. AI generates jud9’s emails, code commits, and other communications with basic human guidance and steering.
